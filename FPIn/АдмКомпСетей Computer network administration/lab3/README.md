@@ -8,7 +8,7 @@
 
 ---
 
-## Часть 1. Запуск PostgreSQL
+## 1. Запуск PostgreSQL
 
 ### 1.1. Подготовка Dockerfile
 
@@ -214,7 +214,7 @@ docker compose exec -T pg-master patronictl -c /postgres0.yml list
 
 ---
 
-## Часть 2. Проверка репликации
+## 2. Проверка репликации
 
 ### 2.1. Подключение к обоим узлам
 
@@ -308,7 +308,7 @@ ERROR:  cannot execute INSERT in a read-only transaction
 
 ---
 
-## Часть 3. Настройка HAProxy
+## 3. Настройка HAProxy
 
 ### 3.1. Единая точка подключения
 
@@ -357,7 +357,7 @@ docker compose exec -T haproxy haproxy -c -f /usr/local/etc/haproxy/haproxy.cfg
 
 ![Статистика HAProxy до остановки лидера](../images/lab3/haproxy-before.png)
 
-*Рисунок 1 – Статистика HAProxy до остановки лидера*
+*Статистика HAProxy до остановки лидера*
 
 ### 3.4. Подключение через HAProxy
 
@@ -440,7 +440,7 @@ server promoting
 
 ![Статистика HAProxy после смены лидера](../images/lab3/haproxy-after.png)
 
-*Рисунок 2 – Статистика HAProxy после смены лидера*
+*Статистика HAProxy после смены лидера*
 
 #### 1.3. Чтение и запись через прежний адрес
 
