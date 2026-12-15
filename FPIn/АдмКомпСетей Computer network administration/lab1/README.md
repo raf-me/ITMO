@@ -1,14 +1,6 @@
 # Лабораторная работа №1. Loki + Zabbix + Grafana
 
-## Цель работы
-
-Настроить сбор журналов Nextcloud и мониторинг режима обслуживания. Вывести состояние сервиса и журнал событий на два дашборда Grafana.
-
-**Окружение:** macOS, Docker Desktop, Docker Compose, Nextcloud 29.0.6, Loki и Promtail 2.9.0, Zabbix 6.4, PostgreSQL 15, Grafana 11.2.0.
-
----
-
-## Часть 1. Логирование
+## 1. Логирование
 
 ### 1.1. Создание docker-compose.yml
 
@@ -155,7 +147,7 @@ docker compose logs promtail | grep 'Seeked'
 promtail-1  | ts=2026-12-13T12:08:30.976273046Z caller=log.go:168 level=info msg="Seeked /opt/nc_data/nextcloud.log - &{Offset:0 Whence:0}"
 ```
 
-В Loki нашли три тестовых сообщения из журнала Nextcloud. У всех записей одна метка запуска.
+В Loki нашел три тестовых сообщения из журнала Nextcloud. У всех записей одна метка запуска.
 
 ```text
 lab1-1797163725 Monitoring test started
@@ -165,7 +157,7 @@ lab1-1797163725 Nextcloud initialized
 
 ---
 
-## Часть 2. Мониторинг
+## 2. Мониторинг
 
 ### 2.1. Подключение к Zabbix
 
@@ -173,7 +165,7 @@ lab1-1797163725 Nextcloud initialized
 
 ### 2.2. Импорт шаблона
 
-Создали файл [template.yml](template.yml) и импортировали шаблон `Test ping template` в группу `Templates/Applications`. Каждые 10 секунд HTTP-агент запрашивает `status.php`. Из ответа Zabbix извлекает поле `maintenance` и заменяет `false` на `healthy`, а `true` на `unhealthy`.
+Создан файл [template.yml](template.yml) и импортирован шаблон `Test ping template` в группу `Templates/Applications`. Каждые 10 секунд HTTP-агент запрашивает `status.php`. Из ответа Zabbix извлекает поле `maintenance` и заменяет `false` на `healthy`, а `true` на `unhealthy`.
 
 ```yaml
 zabbix_export:
@@ -220,7 +212,7 @@ zabbix_export:
 
 ### 2.3. Настройка доверенного домена
 
-Добавили имя контейнера `nextcloud` в список доверенных доменов. Команду выполнили от пользователя `www-data`.
+Добавлен имя контейнера `nextcloud` в список доверенных доменов. Команду выполнен от пользователя `www-data`.
 
 ```bash
 docker compose exec -T -u www-data nextcloud php occ config:system:set trusted_domains 3 --value=nextcloud
@@ -228,7 +220,7 @@ docker compose exec -T -u www-data nextcloud php occ config:system:set trusted_d
 
 ### 2.4. Создание узла
 
-В группе `Applications` создали узел `nextcloud` и привязали к нему шаблон `Test ping template`. Zabbix начал опрашивать `http://nextcloud/status.php`. Первое значение элемента `Nextcloud: ping service` — `healthy`.
+В группе `Applications` создаан узел `nextcloud` и привязан к нему шаблон `Test ping template`. Zabbix начал опрашивать `http://nextcloud/status.php`. Первое значение элемента `Nextcloud: ping service` — `healthy`.
 
 ### 2.5. Проверка триггера
 
@@ -254,7 +246,7 @@ docker compose exec -T -u www-data nextcloud php occ maintenance:mode --off
 
 ---
 
-## Часть 3. Визуализация
+## 3. Визуализация
 
 ### 3.1. Установка плагина Zabbix
 
@@ -317,15 +309,15 @@ sum(count_over_time({job="nextcloud_logs"} | json | level >= 3 | __error__="" [5
 
 ![Состояние Nextcloud до включения режима обслуживания](../images/lab1/healthy.png)
 
-*Рисунок 1 – Состояние Nextcloud до включения режима обслуживания*
+*Состояние Nextcloud до включения режима обслуживания*
 
 ![Включённый режим обслуживания](../images/lab1/unhealthy.png)
 
-*Рисунок 2 – Включённый режим обслуживания*
+*Включённый режим обслуживания*
 
 ![Возврат к состоянию healthy](../images/lab1/recovered.png)
 
-*Рисунок 3 – Возврат к состоянию healthy*
+* Возврат к состоянию healthy*
 
 #### 2.2. Таблица журналов
 
@@ -337,7 +329,7 @@ sum(count_over_time({job="nextcloud_logs"} | json | level >= 3 | __error__="" [5
 
 ![Журнал событий Nextcloud в Grafana](../images/lab1/logs.png)
 
-*Рисунок 4 – Журнал событий Nextcloud в Grafana*
+* Журнал событий Nextcloud в Grafana*
 
 ---
 
