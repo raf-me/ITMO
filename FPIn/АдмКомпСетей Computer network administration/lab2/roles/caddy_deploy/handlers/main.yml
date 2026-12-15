@@ -1,4 +1,0 @@
----
-- name: Reload Caddy
-  ansible.builtin.command: runuser -u caddy -- /usr/bin/caddy reload --config /etc/caddy/Caddyfile
-  when: admin.status == 200

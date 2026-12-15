@@ -1,8 +1,0 @@
----
-domain_name: lab02.localhost
-https_port: 8443
-http_port: 8088
-web_root: /srv/lab02
-log:
-  file: /var/log/caddy/access.log
-  level: INFO
