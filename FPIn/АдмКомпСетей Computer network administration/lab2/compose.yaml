@@ -1,0 +1,15 @@
+name: lab02-ac
+services:
+  server:
+    build: .
+    init: true
+    working_dir: /lab
+    volumes:
+      - .:/lab:ro
+    ports:
+      - "127.0.0.1:8443:8443"
+      - "127.0.0.1:8088:8088"
+    environment:
+      ANSIBLE_CONFIG: /lab/ansible.cfg
+      ANSIBLE_NOCOLOR: "1"
+    command: ["/bin/sh", "-c", "until test -f /var/lib/caddy/lab-ready; do sleep 1; done; exec runuser -u caddy -- /usr/bin/caddy run --config /etc/caddy/Caddyfile"]

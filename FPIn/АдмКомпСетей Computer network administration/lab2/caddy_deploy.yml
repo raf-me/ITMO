@@ -1,0 +1,6 @@
+---
+- name: Deploy local HTTPS site
+  hosts: my_servers
+  gather_facts: false
+  roles:
+    - caddy_deploy

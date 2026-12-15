@@ -1,0 +1,39 @@
+---
+- name: File lifecycle
+  hosts: my_servers
+  gather_facts: false
+  vars:
+    test_path: /tmp/lab02-ansible-test.txt
+  tasks:
+    - name: Create test file
+      ansible.builtin.copy:
+        dest: "{{ test_path }}"
+        content: "test_file_content\n"
+        mode: '0600'
+    - name: Read original content
+      ansible.builtin.command: "cat {{ test_path }}"
+      register: original
+      changed_when: false
+      failed_when: original.stdout != 'test_file_content'
+    - name: Replace content
+      ansible.builtin.copy:
+        dest: "{{ test_path }}"
+        content: "updated_by_ansible\n"
+        mode: '0600'
+    - name: Verify modified content
+      ansible.builtin.command: "cat {{ test_path }}"
+      register: modified
+      changed_when: false
+      failed_when: modified.stdout != 'updated_by_ansible'
+    - name: Show both values
+      ansible.builtin.debug:
+        msg: "{{ original.stdout }} -> {{ modified.stdout }}"
+    - name: Delete test file
+      ansible.builtin.file:
+        path: "{{ test_path }}"
+        state: absent
+    - name: Check path after deletion
+      ansible.builtin.stat:
+        path: "{{ test_path }}"
+      register: result
+      failed_when: result.stat.exists
