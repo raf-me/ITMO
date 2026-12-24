@@ -33,7 +33,7 @@
 20. [Web-разработка (5 сем)](https://github.com/raf-me/ITMO/tree/main/FPIn/Web-разработка)
 21. [Квантовые подходы к обработки информации и ИИ (5 сем)](https://github.com/raf-me/ITMO/tree/main/FPIn/Quantum%20approaches%20to%20information%20processing%20and%20AI)
 22. [Методы оптимизации (5 сем)]()
-23. [Проектирование информационных систем (5 сем)]()
+23. [Проектирование информационных систем (5 сем)](https://github.com/raf-me/ITMO/tree/main/FPIn/Information%20systems%20design)
 24. [Администрирование компьютерных систем (5 сем)](https://github.com/raf-me/ITMO/tree/main/FPIn/АдмКомпСетей%3AComputer%20network%20administration)
 25. [Основы журналистики (5 сем)]()
 26. [Автоматическая обработка текста (5 сем)]()
