@@ -1,0 +1,562 @@
+{
+  "version": 1,
+  "task": "charging",
+  "id": "charging-large",
+  "buses": [
+    {
+      "id": "B000",
+      "arrival": 1,
+      "departure": 20,
+      "power_kw": 50,
+      "required_slots": 2
+    },
+    {
+      "id": "B001",
+      "arrival": 19,
+      "departure": 32,
+      "power_kw": 60,
+      "required_slots": 7
+    },
+    {
+      "id": "B002",
+      "arrival": 7,
+      "departure": 30,
+      "power_kw": 40,
+      "required_slots": 4
+    },
+    {
+      "id": "B003",
+      "arrival": 4,
+      "departure": 28,
+      "power_kw": 40,
+      "required_slots": 6
+    },
+    {
+      "id": "B004",
+      "arrival": 4,
+      "departure": 28,
+      "power_kw": 50,
+      "required_slots": 4
+    },
+    {
+      "id": "B005",
+      "arrival": 1,
+      "departure": 24,
+      "power_kw": 50,
+      "required_slots": 2
+    },
+    {
+      "id": "B006",
+      "arrival": 0,
+      "departure": 17,
+      "power_kw": 75,
+      "required_slots": 5
+    },
+    {
+      "id": "B007",
+      "arrival": 16,
+      "departure": 28,
+      "power_kw": 60,
+      "required_slots": 7
+    },
+    {
+      "id": "B008",
+      "arrival": 12,
+      "departure": 29,
+      "power_kw": 40,
+      "required_slots": 2
+    },
+    {
+      "id": "B009",
+      "arrival": 15,
+      "departure": 35,
+      "power_kw": 40,
+      "required_slots": 4
+    },
+    {
+      "id": "B010",
+      "arrival": 3,
+      "departure": 27,
+      "power_kw": 60,
+      "required_slots": 4
+    },
+    {
+      "id": "B011",
+      "arrival": 17,
+      "departure": 32,
+      "power_kw": 60,
+      "required_slots": 4
+    },
+    {
+      "id": "B012",
+      "arrival": 9,
+      "departure": 31,
+      "power_kw": 75,
+      "required_slots": 2
+    },
+    {
+      "id": "B013",
+      "arrival": 1,
+      "departure": 25,
+      "power_kw": 60,
+      "required_slots": 3
+    },
+    {
+      "id": "B014",
+      "arrival": 6,
+      "departure": 28,
+      "power_kw": 40,
+      "required_slots": 7
+    },
+    {
+      "id": "B015",
+      "arrival": 13,
+      "departure": 31,
+      "power_kw": 75,
+      "required_slots": 5
+    },
+    {
+      "id": "B016",
+      "arrival": 2,
+      "departure": 26,
+      "power_kw": 40,
+      "required_slots": 4
+    },
+    {
+      "id": "B017",
+      "arrival": 3,
+      "departure": 25,
+      "power_kw": 60,
+      "required_slots": 6
+    },
+    {
+      "id": "B018",
+      "arrival": 8,
+      "departure": 31,
+      "power_kw": 60,
+      "required_slots": 3
+    },
+    {
+      "id": "B019",
+      "arrival": 4,
+      "departure": 27,
+      "power_kw": 60,
+      "required_slots": 4
+    },
+    {
+      "id": "B020",
+      "arrival": 14,
+      "departure": 33,
+      "power_kw": 60,
+      "required_slots": 2
+    },
+    {
+      "id": "B021",
+      "arrival": 13,
+      "departure": 34,
+      "power_kw": 60,
+      "required_slots": 4
+    },
+    {
+      "id": "B022",
+      "arrival": 1,
+      "departure": 24,
+      "power_kw": 75,
+      "required_slots": 6
+    },
+    {
+      "id": "B023",
+      "arrival": 13,
+      "departure": 28,
+      "power_kw": 50,
+      "required_slots": 3
+    },
+    {
+      "id": "B024",
+      "arrival": 14,
+      "departure": 26,
+      "power_kw": 60,
+      "required_slots": 5
+    },
+    {
+      "id": "B025",
+      "arrival": 10,
+      "departure": 30,
+      "power_kw": 50,
+      "required_slots": 4
+    },
+    {
+      "id": "B026",
+      "arrival": 11,
+      "departure": 35,
+      "power_kw": 60,
+      "required_slots": 6
+    },
+    {
+      "id": "B027",
+      "arrival": 13,
+      "departure": 29,
+      "power_kw": 50,
+      "required_slots": 7
+    },
+    {
+      "id": "B028",
+      "arrival": 3,
+      "departure": 25,
+      "power_kw": 75,
+      "required_slots": 2
+    },
+    {
+      "id": "B029",
+      "arrival": 6,
+      "departure": 21,
+      "power_kw": 40,
+      "required_slots": 4
+    },
+    {
+      "id": "B030",
+      "arrival": 14,
+      "departure": 33,
+      "power_kw": 75,
+      "required_slots": 7
+    },
+    {
+      "id": "B031",
+      "arrival": 1,
+      "departure": 15,
+      "power_kw": 50,
+      "required_slots": 4
+    },
+    {
+      "id": "B032",
+      "arrival": 14,
+      "departure": 32,
+      "power_kw": 50,
+      "required_slots": 3
+    },
+    {
+      "id": "B033",
+      "arrival": 10,
+      "departure": 32,
+      "power_kw": 50,
+      "required_slots": 6
+    },
+    {
+      "id": "B034",
+      "arrival": 20,
+      "departure": 32,
+      "power_kw": 50,
+      "required_slots": 4
+    },
+    {
+      "id": "B035",
+      "arrival": 12,
+      "departure": 36,
+      "power_kw": 60,
+      "required_slots": 3
+    },
+    {
+      "id": "B036",
+      "arrival": 2,
+      "departure": 24,
+      "power_kw": 50,
+      "required_slots": 7
+    },
+    {
+      "id": "B037",
+      "arrival": 11,
+      "departure": 34,
+      "power_kw": 75,
+      "required_slots": 2
+    },
+    {
+      "id": "B038",
+      "arrival": 3,
+      "departure": 25,
+      "power_kw": 60,
+      "required_slots": 5
+    },
+    {
+      "id": "B039",
+      "arrival": 14,
+      "departure": 31,
+      "power_kw": 50,
+      "required_slots": 7
+    },
+    {
+      "id": "B040",
+      "arrival": 14,
+      "departure": 34,
+      "power_kw": 75,
+      "required_slots": 5
+    },
+    {
+      "id": "B041",
+      "arrival": 15,
+      "departure": 34,
+      "power_kw": 75,
+      "required_slots": 5
+    },
+    {
+      "id": "B042",
+      "arrival": 5,
+      "departure": 23,
+      "power_kw": 60,
+      "required_slots": 5
+    },
+    {
+      "id": "B043",
+      "arrival": 3,
+      "departure": 24,
+      "power_kw": 50,
+      "required_slots": 4
+    },
+    {
+      "id": "B044",
+      "arrival": 10,
+      "departure": 28,
+      "power_kw": 40,
+      "required_slots": 7
+    },
+    {
+      "id": "B045",
+      "arrival": 2,
+      "departure": 15,
+      "power_kw": 50,
+      "required_slots": 6
+    },
+    {
+      "id": "B046",
+      "arrival": 5,
+      "departure": 18,
+      "power_kw": 75,
+      "required_slots": 4
+    },
+    {
+      "id": "B047",
+      "arrival": 9,
+      "departure": 30,
+      "power_kw": 50,
+      "required_slots": 5
+    },
+    {
+      "id": "B048",
+      "arrival": 10,
+      "departure": 30,
+      "power_kw": 60,
+      "required_slots": 5
+    },
+    {
+      "id": "B049",
+      "arrival": 21,
+      "departure": 34,
+      "power_kw": 50,
+      "required_slots": 2
+    },
+    {
+      "id": "B050",
+      "arrival": 2,
+      "departure": 14,
+      "power_kw": 50,
+      "required_slots": 4
+    },
+    {
+      "id": "B051",
+      "arrival": 1,
+      "departure": 24,
+      "power_kw": 50,
+      "required_slots": 3
+    },
+    {
+      "id": "B052",
+      "arrival": 3,
+      "departure": 17,
+      "power_kw": 60,
+      "required_slots": 5
+    },
+    {
+      "id": "B053",
+      "arrival": 11,
+      "departure": 34,
+      "power_kw": 60,
+      "required_slots": 2
+    },
+    {
+      "id": "B054",
+      "arrival": 1,
+      "departure": 18,
+      "power_kw": 50,
+      "required_slots": 2
+    },
+    {
+      "id": "B055",
+      "arrival": 18,
+      "departure": 36,
+      "power_kw": 40,
+      "required_slots": 7
+    },
+    {
+      "id": "B056",
+      "arrival": 4,
+      "departure": 28,
+      "power_kw": 40,
+      "required_slots": 7
+    },
+    {
+      "id": "B057",
+      "arrival": 11,
+      "departure": 30,
+      "power_kw": 40,
+      "required_slots": 3
+    },
+    {
+      "id": "B058",
+      "arrival": 1,
+      "departure": 16,
+      "power_kw": 50,
+      "required_slots": 3
+    },
+    {
+      "id": "B059",
+      "arrival": 8,
+      "departure": 32,
+      "power_kw": 75,
+      "required_slots": 4
+    },
+    {
+      "id": "B060",
+      "arrival": 12,
+      "departure": 28,
+      "power_kw": 40,
+      "required_slots": 2
+    },
+    {
+      "id": "B061",
+      "arrival": 14,
+      "departure": 27,
+      "power_kw": 60,
+      "required_slots": 6
+    },
+    {
+      "id": "B062",
+      "arrival": 13,
+      "departure": 33,
+      "power_kw": 60,
+      "required_slots": 7
+    },
+    {
+      "id": "B063",
+      "arrival": 2,
+      "departure": 18,
+      "power_kw": 75,
+      "required_slots": 4
+    },
+    {
+      "id": "B064",
+      "arrival": 19,
+      "departure": 32,
+      "power_kw": 60,
+      "required_slots": 7
+    },
+    {
+      "id": "B065",
+      "arrival": 0,
+      "departure": 17,
+      "power_kw": 75,
+      "required_slots": 3
+    },
+    {
+      "id": "B066",
+      "arrival": 10,
+      "departure": 30,
+      "power_kw": 75,
+      "required_slots": 2
+    },
+    {
+      "id": "B067",
+      "arrival": 2,
+      "departure": 20,
+      "power_kw": 60,
+      "required_slots": 5
+    }
+  ],
+  "tariff": [
+    2411,
+    2471,
+    3681,
+    3818,
+    3335,
+    2410,
+    3051,
+    3764,
+    3269,
+    578,
+    643,
+    385,
+    463,
+    806,
+    292,
+    438,
+    714,
+    350,
+    668,
+    488,
+    790,
+    309,
+    310,
+    544,
+    428,
+    843,
+    803,
+    3483,
+    2792,
+    3233,
+    2658,
+    3945,
+    2362,
+    2312,
+    2541,
+    3016
+  ],
+  "power_cap_kw": [
+    342,
+    407,
+    568,
+    486,
+    580,
+    580,
+    541,
+    570,
+    585,
+    496,
+    576,
+    476,
+    598,
+    609,
+    607,
+    583,
+    550,
+    599,
+    515,
+    591,
+    609,
+    561,
+    619,
+    600,
+    624,
+    599,
+    572,
+    575,
+    605,
+    573,
+    561,
+    630,
+    494,
+    388,
+    342,
+    342
+  ],
+  "chargers": 12,
+  "peak_weight": 1,
+  "slot_minutes": 30
+}

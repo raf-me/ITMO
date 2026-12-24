@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "task": "cloud",
+  "id": "cloud-small",
+  "nodes": [
+    {
+      "id": "N00",
+      "zone": "Z0",
+      "activation_cost": 127,
+      "cpu": 8,
+      "ram": 28
+    },
+    {
+      "id": "N01",
+      "zone": "Z1",
+      "activation_cost": 158,
+      "cpu": 11,
+      "ram": 22
+    },
+    {
+      "id": "N02",
+      "zone": "Z2",
+      "activation_cost": 79,
+      "cpu": 7,
+      "ram": 18
+    },
+    {
+      "id": "N03",
+      "zone": "Z0",
+      "activation_cost": 40,
+      "cpu": 7,
+      "ram": 27
+    },
+    {
+      "id": "N04",
+      "zone": "Z1",
+      "activation_cost": 55,
+      "cpu": 11,
+      "ram": 18
+    },
+    {
+      "id": "N05",
+      "zone": "Z2",
+      "activation_cost": 43,
+      "cpu": 6,
+      "ram": 12
+    }
+  ],
+  "services": [
+    {
+      "id": "S000",
+      "cpu": 5,
+      "ram": 8,
+      "replica_group": "G00",
+      "allowed_nodes": [
+        "N01",
+        "N02",
+        "N03"
+      ]
+    },
+    {
+      "id": "S001",
+      "cpu": 5,
+      "ram": 14,
+      "replica_group": "G00",
+      "allowed_nodes": [
+        "N03",
+        "N04",
+        "N05"
+      ]
+    },
+    {
+      "id": "S002",
+      "cpu": 7,
+      "ram": 8,
+      "replica_group": "G00",
+      "allowed_nodes": [
+        "N03",
+        "N04",
+        "N05"
+      ]
+    },
+    {
+      "id": "S003",
+      "cpu": 2,
+      "ram": 4,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N04"
+      ]
+    },
+    {
+      "id": "S004",
+      "cpu": 3,
+      "ram": 2,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N01",
+        "N03",
+        "N04"
+      ]
+    },
+    {
+      "id": "S005",
+      "cpu": 1,
+      "ram": 6,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N02",
+        "N03"
+      ]
+    },
+    {
+      "id": "S006",
+      "cpu": 1,
+      "ram": 9,
+      "replica_group": "G02",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N05"
+      ]
+    },
+    {
+      "id": "S007",
+      "cpu": 3,
+      "ram": 4,
+      "replica_group": "G02",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N04",
+        "N05"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "from": "S000",
+      "to": "S001",
+      "volume": 13
+    },
+    {
+      "from": "S000",
+      "to": "S005",
+      "volume": 3
+    },
+    {
+      "from": "S000",
+      "to": "S006",
+      "volume": 3
+    },
+    {
+      "from": "S000",
+      "to": "S007",
+      "volume": 6
+    },
+    {
+      "from": "S001",
+      "to": "S002",
+      "volume": 4
+    },
+    {
+      "from": "S001",
+      "to": "S003",
+      "volume": 21
+    },
+    {
+      "from": "S001",
+      "to": "S004",
+      "volume": 3
+    },
+    {
+      "from": "S001",
+      "to": "S007",
+      "volume": 8
+    },
+    {
+      "from": "S002",
+      "to": "S000",
+      "volume": 13
+    },
+    {
+      "from": "S002",
+      "to": "S001",
+      "volume": 19
+    },
+    {
+      "from": "S002",
+      "to": "S004",
+      "volume": 5
+    },
+    {
+      "from": "S002",
+      "to": "S006",
+      "volume": 17
+    },
+    {
+      "from": "S003",
+      "to": "S000",
+      "volume": 18
+    },
+    {
+      "from": "S003",
+      "to": "S001",
+      "volume": 19
+    },
+    {
+      "from": "S003",
+      "to": "S005",
+      "volume": 19
+    },
+    {
+      "from": "S004",
+      "to": "S000",
+      "volume": 25
+    },
+    {
+      "from": "S004",
+      "to": "S003",
+      "volume": 14
+    },
+    {
+      "from": "S004",
+      "to": "S005",
+      "volume": 25
+    },
+    {
+      "from": "S005",
+      "to": "S001",
+      "volume": 20
+    },
+    {
+      "from": "S005",
+      "to": "S002",
+      "volume": 9
+    },
+    {
+      "from": "S005",
+      "to": "S004",
+      "volume": 7
+    },
+    {
+      "from": "S005",
+      "to": "S006",
+      "volume": 19
+    },
+    {
+      "from": "S006",
+      "to": "S001",
+      "volume": 5
+    },
+    {
+      "from": "S006",
+      "to": "S002",
+      "volume": 18
+    },
+    {
+      "from": "S006",
+      "to": "S007",
+      "volume": 5
+    },
+    {
+      "from": "S007",
+      "to": "S002",
+      "volume": 2
+    },
+    {
+      "from": "S007",
+      "to": "S003",
+      "volume": 7
+    }
+  ],
+  "same_zone_rate": 2,
+  "cross_zone_rate": 7
+}

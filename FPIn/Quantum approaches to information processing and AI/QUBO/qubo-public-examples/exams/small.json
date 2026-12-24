@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "task": "exams",
+  "id": "exams-small",
+  "slots": [
+    {
+      "id": "D0P0",
+      "day": 0,
+      "period": 0
+    },
+    {
+      "id": "D0P1",
+      "day": 0,
+      "period": 1
+    },
+    {
+      "id": "D0P2",
+      "day": 0,
+      "period": 2
+    },
+    {
+      "id": "D1P0",
+      "day": 1,
+      "period": 0
+    },
+    {
+      "id": "D1P1",
+      "day": 1,
+      "period": 1
+    },
+    {
+      "id": "D1P2",
+      "day": 1,
+      "period": 2
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R00",
+      "capacity": 8,
+      "accessible": true,
+      "available_slots": [
+        "D0P0",
+        "D0P1",
+        "D1P1",
+        "D1P2"
+      ]
+    },
+    {
+      "id": "R01",
+      "capacity": 12,
+      "accessible": false,
+      "available_slots": [
+        "D0P0",
+        "D0P1",
+        "D0P2",
+        "D1P1",
+        "D1P2"
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "id": "E000",
+      "students": [
+        "U004",
+        "U012",
+        "U022",
+        "U028",
+        "U032",
+        "U036"
+      ],
+      "instructor": "T03",
+      "accessible_required": false,
+      "slot_cost": {
+        "D0P1": 48,
+        "D1P0": 7,
+        "D1P1": 28,
+        "D1P2": 11
+      }
+    },
+    {
+      "id": "E001",
+      "students": [
+        "U005",
+        "U006",
+        "U008",
+        "U009",
+        "U013",
+        "U015",
+        "U025",
+        "U026",
+        "U029",
+        "U041",
+        "U047"
+      ],
+      "instructor": "T01",
+      "accessible_required": false,
+      "slot_cost": {
+        "D0P2": 48,
+        "D1P1": 51,
+        "D1P2": 51
+      }
+    },
+    {
+      "id": "E002",
+      "students": [
+        "U000",
+        "U006",
+        "U010",
+        "U017",
+        "U018",
+        "U023",
+        "U046"
+      ],
+      "instructor": "T03",
+      "accessible_required": false,
+      "slot_cost": {
+        "D0P0": 38,
+        "D0P1": 25,
+        "D0P2": 36,
+        "D1P1": 31,
+        "D1P2": 32
+      }
+    },
+    {
+      "id": "E003",
+      "students": [
+        "U007",
+        "U014",
+        "U015",
+        "U019"
+      ],
+      "instructor": "T03",
+      "accessible_required": true,
+      "slot_cost": {
+        "D0P0": 57,
+        "D1P0": 51
+      }
+    },
+    {
+      "id": "E004",
+      "students": [
+        "U016",
+        "U020",
+        "U024",
+        "U033",
+        "U036",
+        "U039",
+        "U040"
+      ],
+      "instructor": "T00",
+      "accessible_required": false,
+      "slot_cost": {
+        "D1P1": 31,
+        "D1P2": 59
+      }
+    },
+    {
+      "id": "E005",
+      "students": [
+        "U001",
+        "U003",
+        "U005",
+        "U012",
+        "U021",
+        "U024",
+        "U026",
+        "U033",
+        "U036",
+        "U037"
+      ],
+      "instructor": "T01",
+      "accessible_required": false,
+      "slot_cost": {
+        "D0P0": 18,
+        "D0P1": 50,
+        "D0P2": 31,
+        "D1P0": 9,
+        "D1P2": 10
+      }
+    },
+    {
+      "id": "E006",
+      "students": [
+        "U002",
+        "U003",
+        "U034",
+        "U037"
+      ],
+      "instructor": "T00",
+      "accessible_required": false,
+      "slot_cost": {
+        "D0P0": 4,
+        "D0P1": 39,
+        "D0P2": 56,
+        "D1P0": 30,
+        "D1P1": 60,
+        "D1P2": 54
+      }
+    },
+    {
+      "id": "E007",
+      "students": [
+        "U003",
+        "U011",
+        "U017",
+        "U018",
+        "U023",
+        "U027",
+        "U028",
+        "U031",
+        "U039",
+        "U044",
+        "U045",
+        "U047"
+      ],
+      "instructor": "T00",
+      "accessible_required": false,
+      "slot_cost": {
+        "D0P0": 35,
+        "D0P2": 39,
+        "D1P0": 5,
+        "D1P2": 57
+      }
+    }
+  ],
+  "consecutive_penalty": 3
+}

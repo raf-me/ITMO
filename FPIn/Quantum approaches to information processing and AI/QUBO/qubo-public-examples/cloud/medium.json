@@ -1,0 +1,1798 @@
+{
+  "version": 1,
+  "task": "cloud",
+  "id": "cloud-medium",
+  "nodes": [
+    {
+      "id": "N00",
+      "zone": "Z0",
+      "activation_cost": 98,
+      "cpu": 16,
+      "ram": 57
+    },
+    {
+      "id": "N01",
+      "zone": "Z1",
+      "activation_cost": 147,
+      "cpu": 18,
+      "ram": 39
+    },
+    {
+      "id": "N02",
+      "zone": "Z2",
+      "activation_cost": 73,
+      "cpu": 19,
+      "ram": 41
+    },
+    {
+      "id": "N03",
+      "zone": "Z0",
+      "activation_cost": 141,
+      "cpu": 17,
+      "ram": 45
+    },
+    {
+      "id": "N04",
+      "zone": "Z1",
+      "activation_cost": 111,
+      "cpu": 23,
+      "ram": 42
+    },
+    {
+      "id": "N05",
+      "zone": "Z2",
+      "activation_cost": 122,
+      "cpu": 22,
+      "ram": 51
+    },
+    {
+      "id": "N06",
+      "zone": "Z0",
+      "activation_cost": 41,
+      "cpu": 22,
+      "ram": 76
+    },
+    {
+      "id": "N07",
+      "zone": "Z1",
+      "activation_cost": 133,
+      "cpu": 21,
+      "ram": 48
+    },
+    {
+      "id": "N08",
+      "zone": "Z2",
+      "activation_cost": 81,
+      "cpu": 20,
+      "ram": 35
+    },
+    {
+      "id": "N09",
+      "zone": "Z0",
+      "activation_cost": 176,
+      "cpu": 19,
+      "ram": 22
+    },
+    {
+      "id": "N10",
+      "zone": "Z1",
+      "activation_cost": 81,
+      "cpu": 22,
+      "ram": 28
+    },
+    {
+      "id": "N11",
+      "zone": "Z2",
+      "activation_cost": 92,
+      "cpu": 19,
+      "ram": 45
+    }
+  ],
+  "services": [
+    {
+      "id": "S000",
+      "cpu": 6,
+      "ram": 6,
+      "replica_group": "G00",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N04",
+        "N06",
+        "N07",
+        "N08",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S001",
+      "cpu": 6,
+      "ram": 13,
+      "replica_group": "G00",
+      "allowed_nodes": [
+        "N01",
+        "N03",
+        "N06",
+        "N08",
+        "N10"
+      ]
+    },
+    {
+      "id": "S002",
+      "cpu": 2,
+      "ram": 6,
+      "replica_group": "G00",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S003",
+      "cpu": 5,
+      "ram": 2,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N04",
+        "N06",
+        "N07",
+        "N08",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S004",
+      "cpu": 3,
+      "ram": 6,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S005",
+      "cpu": 1,
+      "ram": 2,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N02",
+        "N05",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S006",
+      "cpu": 1,
+      "ram": 8,
+      "replica_group": "G02",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N06",
+        "N07",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S007",
+      "cpu": 7,
+      "ram": 11,
+      "replica_group": "G02",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S008",
+      "cpu": 7,
+      "ram": 7,
+      "replica_group": "G02",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N03",
+        "N04",
+        "N05",
+        "N07",
+        "N08",
+        "N11"
+      ]
+    },
+    {
+      "id": "S009",
+      "cpu": 7,
+      "ram": 2,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N09",
+        "N11"
+      ]
+    },
+    {
+      "id": "S010",
+      "cpu": 6,
+      "ram": 9,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S011",
+      "cpu": 4,
+      "ram": 11,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S012",
+      "cpu": 5,
+      "ram": 15,
+      "replica_group": "G04",
+      "allowed_nodes": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S013",
+      "cpu": 5,
+      "ram": 9,
+      "replica_group": "G04",
+      "allowed_nodes": [
+        "N02",
+        "N03",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S014",
+      "cpu": 2,
+      "ram": 3,
+      "replica_group": "G04",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S015",
+      "cpu": 6,
+      "ram": 11,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N04",
+        "N05",
+        "N08",
+        "N11"
+      ]
+    },
+    {
+      "id": "S016",
+      "cpu": 1,
+      "ram": 9,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N03",
+        "N07",
+        "N08",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S017",
+      "cpu": 7,
+      "ram": 13,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N02",
+        "N04",
+        "N05",
+        "N07",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S018",
+      "cpu": 2,
+      "ram": 10,
+      "replica_group": "G06",
+      "allowed_nodes": [
+        "N01",
+        "N02",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S019",
+      "cpu": 1,
+      "ram": 2,
+      "replica_group": "G06",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N04",
+        "N06",
+        "N07",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S020",
+      "cpu": 6,
+      "ram": 15,
+      "replica_group": "G06",
+      "allowed_nodes": [
+        "N00",
+        "N02",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N11"
+      ]
+    },
+    {
+      "id": "S021",
+      "cpu": 1,
+      "ram": 12,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N02",
+        "N04",
+        "N05",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S022",
+      "cpu": 6,
+      "ram": 14,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N07",
+        "N08",
+        "N09"
+      ]
+    },
+    {
+      "id": "S023",
+      "cpu": 6,
+      "ram": 4,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N03",
+        "N05",
+        "N06",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S024",
+      "cpu": 7,
+      "ram": 7,
+      "replica_group": "G08",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07"
+      ]
+    },
+    {
+      "id": "S025",
+      "cpu": 1,
+      "ram": 3,
+      "replica_group": "G08",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N04",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S026",
+      "cpu": 7,
+      "ram": 11,
+      "replica_group": "G08",
+      "allowed_nodes": [
+        "N00",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S027",
+      "cpu": 7,
+      "ram": 15,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N06",
+        "N08",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S028",
+      "cpu": 4,
+      "ram": 13,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S029",
+      "cpu": 7,
+      "ram": 13,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S030",
+      "cpu": 7,
+      "ram": 15,
+      "replica_group": "G10",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N06",
+        "N07",
+        "N08",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S031",
+      "cpu": 1,
+      "ram": 4,
+      "replica_group": "G10",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N07",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S032",
+      "cpu": 4,
+      "ram": 6,
+      "replica_group": "G10",
+      "allowed_nodes": [
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N07",
+        "N08"
+      ]
+    },
+    {
+      "id": "S033",
+      "cpu": 4,
+      "ram": 3,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N06",
+        "N07",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S034",
+      "cpu": 1,
+      "ram": 2,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N04",
+        "N06",
+        "N07",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S035",
+      "cpu": 1,
+      "ram": 2,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N04",
+        "N06",
+        "N07"
+      ]
+    },
+    {
+      "id": "S036",
+      "cpu": 2,
+      "ram": 8,
+      "replica_group": "G12",
+      "allowed_nodes": [
+        "N01",
+        "N03",
+        "N04",
+        "N05",
+        "N07",
+        "N08",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S037",
+      "cpu": 1,
+      "ram": 14,
+      "replica_group": "G12",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S038",
+      "cpu": 1,
+      "ram": 3,
+      "replica_group": "G12",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N05",
+        "N07",
+        "N08",
+        "N09"
+      ]
+    },
+    {
+      "id": "S039",
+      "cpu": 7,
+      "ram": 15,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N06",
+        "N07",
+        "N08",
+        "N10"
+      ]
+    },
+    {
+      "id": "S040",
+      "cpu": 7,
+      "ram": 13,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N04",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N11"
+      ]
+    },
+    {
+      "id": "S041",
+      "cpu": 2,
+      "ram": 3,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N06",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S042",
+      "cpu": 3,
+      "ram": 11,
+      "replica_group": "G14",
+      "allowed_nodes": [
+        "N00",
+        "N01",
+        "N03",
+        "N05",
+        "N06",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S043",
+      "cpu": 6,
+      "ram": 5,
+      "replica_group": "G14",
+      "allowed_nodes": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10"
+      ]
+    },
+    {
+      "id": "S044",
+      "cpu": 1,
+      "ram": 4,
+      "replica_group": "G14",
+      "allowed_nodes": [
+        "N00",
+        "N03",
+        "N04",
+        "N07",
+        "N08"
+      ]
+    },
+    {
+      "id": "S045",
+      "cpu": 6,
+      "ram": 4,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N01",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S046",
+      "cpu": 3,
+      "ram": 14,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N02",
+        "N03",
+        "N05",
+        "N06",
+        "N07",
+        "N08",
+        "N10",
+        "N11"
+      ]
+    },
+    {
+      "id": "S047",
+      "cpu": 6,
+      "ram": 12,
+      "replica_group": null,
+      "allowed_nodes": [
+        "N00",
+        "N02",
+        "N04",
+        "N06",
+        "N07",
+        "N09",
+        "N10",
+        "N11"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "from": "S000",
+      "to": "S001",
+      "volume": 15
+    },
+    {
+      "from": "S000",
+      "to": "S004",
+      "volume": 10
+    },
+    {
+      "from": "S000",
+      "to": "S017",
+      "volume": 1
+    },
+    {
+      "from": "S000",
+      "to": "S026",
+      "volume": 8
+    },
+    {
+      "from": "S001",
+      "to": "S000",
+      "volume": 20
+    },
+    {
+      "from": "S001",
+      "to": "S006",
+      "volume": 4
+    },
+    {
+      "from": "S001",
+      "to": "S030",
+      "volume": 5
+    },
+    {
+      "from": "S001",
+      "to": "S047",
+      "volume": 7
+    },
+    {
+      "from": "S002",
+      "to": "S000",
+      "volume": 22
+    },
+    {
+      "from": "S002",
+      "to": "S006",
+      "volume": 4
+    },
+    {
+      "from": "S002",
+      "to": "S031",
+      "volume": 2
+    },
+    {
+      "from": "S003",
+      "to": "S000",
+      "volume": 3
+    },
+    {
+      "from": "S003",
+      "to": "S002",
+      "volume": 12
+    },
+    {
+      "from": "S003",
+      "to": "S011",
+      "volume": 8
+    },
+    {
+      "from": "S003",
+      "to": "S024",
+      "volume": 4
+    },
+    {
+      "from": "S004",
+      "to": "S002",
+      "volume": 14
+    },
+    {
+      "from": "S004",
+      "to": "S005",
+      "volume": 23
+    },
+    {
+      "from": "S004",
+      "to": "S006",
+      "volume": 3
+    },
+    {
+      "from": "S004",
+      "to": "S027",
+      "volume": 8
+    },
+    {
+      "from": "S005",
+      "to": "S001",
+      "volume": 14
+    },
+    {
+      "from": "S005",
+      "to": "S006",
+      "volume": 16
+    },
+    {
+      "from": "S005",
+      "to": "S014",
+      "volume": 8
+    },
+    {
+      "from": "S005",
+      "to": "S016",
+      "volume": 7
+    },
+    {
+      "from": "S006",
+      "to": "S002",
+      "volume": 7
+    },
+    {
+      "from": "S006",
+      "to": "S003",
+      "volume": 3
+    },
+    {
+      "from": "S006",
+      "to": "S009",
+      "volume": 2
+    },
+    {
+      "from": "S006",
+      "to": "S010",
+      "volume": 5
+    },
+    {
+      "from": "S007",
+      "to": "S001",
+      "volume": 2
+    },
+    {
+      "from": "S007",
+      "to": "S009",
+      "volume": 8
+    },
+    {
+      "from": "S007",
+      "to": "S012",
+      "volume": 21
+    },
+    {
+      "from": "S007",
+      "to": "S043",
+      "volume": 6
+    },
+    {
+      "from": "S008",
+      "to": "S001",
+      "volume": 6
+    },
+    {
+      "from": "S008",
+      "to": "S009",
+      "volume": 7
+    },
+    {
+      "from": "S008",
+      "to": "S013",
+      "volume": 4
+    },
+    {
+      "from": "S008",
+      "to": "S038",
+      "volume": 7
+    },
+    {
+      "from": "S009",
+      "to": "S007",
+      "volume": 12
+    },
+    {
+      "from": "S009",
+      "to": "S008",
+      "volume": 4
+    },
+    {
+      "from": "S009",
+      "to": "S031",
+      "volume": 8
+    },
+    {
+      "from": "S009",
+      "to": "S042",
+      "volume": 7
+    },
+    {
+      "from": "S010",
+      "to": "S009",
+      "volume": 17
+    },
+    {
+      "from": "S010",
+      "to": "S013",
+      "volume": 14
+    },
+    {
+      "from": "S010",
+      "to": "S014",
+      "volume": 4
+    },
+    {
+      "from": "S010",
+      "to": "S019",
+      "volume": 8
+    },
+    {
+      "from": "S011",
+      "to": "S009",
+      "volume": 17
+    },
+    {
+      "from": "S011",
+      "to": "S013",
+      "volume": 11
+    },
+    {
+      "from": "S011",
+      "to": "S016",
+      "volume": 5
+    },
+    {
+      "from": "S011",
+      "to": "S020",
+      "volume": 6
+    },
+    {
+      "from": "S012",
+      "to": "S008",
+      "volume": 16
+    },
+    {
+      "from": "S012",
+      "to": "S010",
+      "volume": 8
+    },
+    {
+      "from": "S012",
+      "to": "S022",
+      "volume": 1
+    },
+    {
+      "from": "S013",
+      "to": "S009",
+      "volume": 25
+    },
+    {
+      "from": "S013",
+      "to": "S011",
+      "volume": 18
+    },
+    {
+      "from": "S013",
+      "to": "S015",
+      "volume": 5
+    },
+    {
+      "from": "S013",
+      "to": "S031",
+      "volume": 8
+    },
+    {
+      "from": "S014",
+      "to": "S008",
+      "volume": 2
+    },
+    {
+      "from": "S014",
+      "to": "S016",
+      "volume": 18
+    },
+    {
+      "from": "S014",
+      "to": "S018",
+      "volume": 15
+    },
+    {
+      "from": "S014",
+      "to": "S031",
+      "volume": 7
+    },
+    {
+      "from": "S015",
+      "to": "S014",
+      "volume": 14
+    },
+    {
+      "from": "S015",
+      "to": "S017",
+      "volume": 14
+    },
+    {
+      "from": "S015",
+      "to": "S019",
+      "volume": 14
+    },
+    {
+      "from": "S015",
+      "to": "S023",
+      "volume": 6
+    },
+    {
+      "from": "S016",
+      "to": "S018",
+      "volume": 25
+    },
+    {
+      "from": "S016",
+      "to": "S020",
+      "volume": 3
+    },
+    {
+      "from": "S016",
+      "to": "S042",
+      "volume": 7
+    },
+    {
+      "from": "S017",
+      "to": "S016",
+      "volume": 25
+    },
+    {
+      "from": "S017",
+      "to": "S019",
+      "volume": 19
+    },
+    {
+      "from": "S017",
+      "to": "S039",
+      "volume": 5
+    },
+    {
+      "from": "S017",
+      "to": "S044",
+      "volume": 8
+    },
+    {
+      "from": "S018",
+      "to": "S001",
+      "volume": 2
+    },
+    {
+      "from": "S018",
+      "to": "S017",
+      "volume": 17
+    },
+    {
+      "from": "S018",
+      "to": "S020",
+      "volume": 24
+    },
+    {
+      "from": "S018",
+      "to": "S024",
+      "volume": 1
+    },
+    {
+      "from": "S019",
+      "to": "S004",
+      "volume": 4
+    },
+    {
+      "from": "S019",
+      "to": "S016",
+      "volume": 23
+    },
+    {
+      "from": "S019",
+      "to": "S017",
+      "volume": 23
+    },
+    {
+      "from": "S019",
+      "to": "S036",
+      "volume": 2
+    },
+    {
+      "from": "S020",
+      "to": "S000",
+      "volume": 1
+    },
+    {
+      "from": "S020",
+      "to": "S016",
+      "volume": 9
+    },
+    {
+      "from": "S020",
+      "to": "S017",
+      "volume": 23
+    },
+    {
+      "from": "S020",
+      "to": "S019",
+      "volume": 7
+    },
+    {
+      "from": "S021",
+      "to": "S010",
+      "volume": 4
+    },
+    {
+      "from": "S021",
+      "to": "S023",
+      "volume": 20
+    },
+    {
+      "from": "S021",
+      "to": "S027",
+      "volume": 5
+    },
+    {
+      "from": "S021",
+      "to": "S039",
+      "volume": 3
+    },
+    {
+      "from": "S022",
+      "to": "S023",
+      "volume": 10
+    },
+    {
+      "from": "S022",
+      "to": "S025",
+      "volume": 25
+    },
+    {
+      "from": "S022",
+      "to": "S026",
+      "volume": 17
+    },
+    {
+      "from": "S022",
+      "to": "S031",
+      "volume": 1
+    },
+    {
+      "from": "S023",
+      "to": "S014",
+      "volume": 8
+    },
+    {
+      "from": "S023",
+      "to": "S017",
+      "volume": 6
+    },
+    {
+      "from": "S023",
+      "to": "S024",
+      "volume": 20
+    },
+    {
+      "from": "S023",
+      "to": "S025",
+      "volume": 12
+    },
+    {
+      "from": "S024",
+      "to": "S011",
+      "volume": 1
+    },
+    {
+      "from": "S024",
+      "to": "S021",
+      "volume": 7
+    },
+    {
+      "from": "S024",
+      "to": "S022",
+      "volume": 23
+    },
+    {
+      "from": "S024",
+      "to": "S045",
+      "volume": 3
+    },
+    {
+      "from": "S025",
+      "to": "S002",
+      "volume": 3
+    },
+    {
+      "from": "S025",
+      "to": "S021",
+      "volume": 17
+    },
+    {
+      "from": "S025",
+      "to": "S022",
+      "volume": 6
+    },
+    {
+      "from": "S025",
+      "to": "S024",
+      "volume": 14
+    },
+    {
+      "from": "S026",
+      "to": "S019",
+      "volume": 5
+    },
+    {
+      "from": "S026",
+      "to": "S025",
+      "volume": 9
+    },
+    {
+      "from": "S026",
+      "to": "S027",
+      "volume": 12
+    },
+    {
+      "from": "S026",
+      "to": "S042",
+      "volume": 3
+    },
+    {
+      "from": "S027",
+      "to": "S001",
+      "volume": 5
+    },
+    {
+      "from": "S027",
+      "to": "S008",
+      "volume": 2
+    },
+    {
+      "from": "S027",
+      "to": "S024",
+      "volume": 18
+    },
+    {
+      "from": "S027",
+      "to": "S025",
+      "volume": 18
+    },
+    {
+      "from": "S028",
+      "to": "S008",
+      "volume": 2
+    },
+    {
+      "from": "S028",
+      "to": "S020",
+      "volume": 5
+    },
+    {
+      "from": "S028",
+      "to": "S029",
+      "volume": 5
+    },
+    {
+      "from": "S028",
+      "to": "S031",
+      "volume": 19
+    },
+    {
+      "from": "S029",
+      "to": "S007",
+      "volume": 1
+    },
+    {
+      "from": "S029",
+      "to": "S016",
+      "volume": 3
+    },
+    {
+      "from": "S029",
+      "to": "S030",
+      "volume": 24
+    },
+    {
+      "from": "S029",
+      "to": "S032",
+      "volume": 5
+    },
+    {
+      "from": "S030",
+      "to": "S002",
+      "volume": 3
+    },
+    {
+      "from": "S030",
+      "to": "S020",
+      "volume": 1
+    },
+    {
+      "from": "S030",
+      "to": "S031",
+      "volume": 24
+    },
+    {
+      "from": "S030",
+      "to": "S032",
+      "volume": 10
+    },
+    {
+      "from": "S031",
+      "to": "S028",
+      "volume": 10
+    },
+    {
+      "from": "S031",
+      "to": "S032",
+      "volume": 19
+    },
+    {
+      "from": "S031",
+      "to": "S033",
+      "volume": 25
+    },
+    {
+      "from": "S031",
+      "to": "S047",
+      "volume": 2
+    },
+    {
+      "from": "S032",
+      "to": "S009",
+      "volume": 2
+    },
+    {
+      "from": "S032",
+      "to": "S028",
+      "volume": 9
+    },
+    {
+      "from": "S032",
+      "to": "S031",
+      "volume": 3
+    },
+    {
+      "from": "S033",
+      "to": "S028",
+      "volume": 3
+    },
+    {
+      "from": "S033",
+      "to": "S030",
+      "volume": 15
+    },
+    {
+      "from": "S033",
+      "to": "S032",
+      "volume": 5
+    },
+    {
+      "from": "S033",
+      "to": "S043",
+      "volume": 4
+    },
+    {
+      "from": "S034",
+      "to": "S028",
+      "volume": 18
+    },
+    {
+      "from": "S034",
+      "to": "S033",
+      "volume": 24
+    },
+    {
+      "from": "S034",
+      "to": "S035",
+      "volume": 7
+    },
+    {
+      "from": "S034",
+      "to": "S044",
+      "volume": 1
+    },
+    {
+      "from": "S035",
+      "to": "S001",
+      "volume": 8
+    },
+    {
+      "from": "S035",
+      "to": "S036",
+      "volume": 17
+    },
+    {
+      "from": "S035",
+      "to": "S037",
+      "volume": 10
+    },
+    {
+      "from": "S035",
+      "to": "S046",
+      "volume": 2
+    },
+    {
+      "from": "S036",
+      "to": "S015",
+      "volume": 2
+    },
+    {
+      "from": "S036",
+      "to": "S039",
+      "volume": 23
+    },
+    {
+      "from": "S036",
+      "to": "S040",
+      "volume": 10
+    },
+    {
+      "from": "S036",
+      "to": "S044",
+      "volume": 5
+    },
+    {
+      "from": "S037",
+      "to": "S011",
+      "volume": 7
+    },
+    {
+      "from": "S037",
+      "to": "S013",
+      "volume": 7
+    },
+    {
+      "from": "S037",
+      "to": "S035",
+      "volume": 8
+    },
+    {
+      "from": "S037",
+      "to": "S039",
+      "volume": 12
+    },
+    {
+      "from": "S038",
+      "to": "S003",
+      "volume": 2
+    },
+    {
+      "from": "S038",
+      "to": "S016",
+      "volume": 6
+    },
+    {
+      "from": "S038",
+      "to": "S035",
+      "volume": 14
+    },
+    {
+      "from": "S038",
+      "to": "S041",
+      "volume": 6
+    },
+    {
+      "from": "S039",
+      "to": "S008",
+      "volume": 2
+    },
+    {
+      "from": "S039",
+      "to": "S036",
+      "volume": 7
+    },
+    {
+      "from": "S039",
+      "to": "S038",
+      "volume": 13
+    },
+    {
+      "from": "S039",
+      "to": "S041",
+      "volume": 11
+    },
+    {
+      "from": "S040",
+      "to": "S037",
+      "volume": 5
+    },
+    {
+      "from": "S040",
+      "to": "S038",
+      "volume": 12
+    },
+    {
+      "from": "S040",
+      "to": "S039",
+      "volume": 8
+    },
+    {
+      "from": "S040",
+      "to": "S047",
+      "volume": 5
+    },
+    {
+      "from": "S041",
+      "to": "S007",
+      "volume": 8
+    },
+    {
+      "from": "S041",
+      "to": "S035",
+      "volume": 20
+    },
+    {
+      "from": "S041",
+      "to": "S039",
+      "volume": 16
+    },
+    {
+      "from": "S041",
+      "to": "S040",
+      "volume": 3
+    },
+    {
+      "from": "S042",
+      "to": "S030",
+      "volume": 7
+    },
+    {
+      "from": "S042",
+      "to": "S045",
+      "volume": 11
+    },
+    {
+      "from": "S042",
+      "to": "S047",
+      "volume": 4
+    },
+    {
+      "from": "S043",
+      "to": "S007",
+      "volume": 3
+    },
+    {
+      "from": "S043",
+      "to": "S014",
+      "volume": 5
+    },
+    {
+      "from": "S043",
+      "to": "S044",
+      "volume": 19
+    },
+    {
+      "from": "S043",
+      "to": "S047",
+      "volume": 13
+    },
+    {
+      "from": "S044",
+      "to": "S001",
+      "volume": 3
+    },
+    {
+      "from": "S044",
+      "to": "S020",
+      "volume": 8
+    },
+    {
+      "from": "S044",
+      "to": "S043",
+      "volume": 25
+    },
+    {
+      "from": "S044",
+      "to": "S045",
+      "volume": 17
+    },
+    {
+      "from": "S045",
+      "to": "S029",
+      "volume": 1
+    },
+    {
+      "from": "S045",
+      "to": "S030",
+      "volume": 5
+    },
+    {
+      "from": "S045",
+      "to": "S043",
+      "volume": 25
+    },
+    {
+      "from": "S045",
+      "to": "S047",
+      "volume": 18
+    },
+    {
+      "from": "S046",
+      "to": "S029",
+      "volume": 7
+    },
+    {
+      "from": "S046",
+      "to": "S042",
+      "volume": 8
+    },
+    {
+      "from": "S046",
+      "to": "S045",
+      "volume": 23
+    },
+    {
+      "from": "S047",
+      "to": "S012",
+      "volume": 8
+    },
+    {
+      "from": "S047",
+      "to": "S023",
+      "volume": 3
+    },
+    {
+      "from": "S047",
+      "to": "S045",
+      "volume": 23
+    },
+    {
+      "from": "S047",
+      "to": "S046",
+      "volume": 4
+    }
+  ],
+  "same_zone_rate": 2,
+  "cross_zone_rate": 7
+}

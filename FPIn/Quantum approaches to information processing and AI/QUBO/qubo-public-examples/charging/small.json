@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "task": "charging",
+  "id": "charging-small",
+  "buses": [
+    {
+      "id": "B000",
+      "arrival": 3,
+      "departure": 10,
+      "power_kw": 40,
+      "required_slots": 3
+    },
+    {
+      "id": "B001",
+      "arrival": 1,
+      "departure": 9,
+      "power_kw": 75,
+      "required_slots": 3
+    },
+    {
+      "id": "B002",
+      "arrival": 4,
+      "departure": 12,
+      "power_kw": 50,
+      "required_slots": 2
+    },
+    {
+      "id": "B003",
+      "arrival": 7,
+      "departure": 12,
+      "power_kw": 50,
+      "required_slots": 2
+    },
+    {
+      "id": "B004",
+      "arrival": 3,
+      "departure": 8,
+      "power_kw": 50,
+      "required_slots": 2
+    }
+  ],
+  "tariff": [
+    467,
+    443,
+    528,
+    68,
+    141,
+    82,
+    92,
+    51,
+    125,
+    680,
+    635,
+    609
+  ],
+  "power_cap_kw": [
+    60,
+    120,
+    148,
+    126,
+    172,
+    88,
+    172,
+    142,
+    129,
+    131,
+    143,
+    95
+  ],
+  "chargers": 3,
+  "peak_weight": 1,
+  "slot_minutes": 30
+}

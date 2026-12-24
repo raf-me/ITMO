@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "task": "charging",
+  "id": "charging-medium",
+  "buses": [
+    {
+      "id": "B000",
+      "arrival": 7,
+      "departure": 18,
+      "power_kw": 50,
+      "required_slots": 7
+    },
+    {
+      "id": "B001",
+      "arrival": 3,
+      "departure": 15,
+      "power_kw": 60,
+      "required_slots": 3
+    },
+    {
+      "id": "B002",
+      "arrival": 8,
+      "departure": 19,
+      "power_kw": 50,
+      "required_slots": 5
+    },
+    {
+      "id": "B003",
+      "arrival": 12,
+      "departure": 21,
+      "power_kw": 60,
+      "required_slots": 2
+    },
+    {
+      "id": "B004",
+      "arrival": 3,
+      "departure": 19,
+      "power_kw": 75,
+      "required_slots": 6
+    },
+    {
+      "id": "B005",
+      "arrival": 6,
+      "departure": 20,
+      "power_kw": 40,
+      "required_slots": 6
+    },
+    {
+      "id": "B006",
+      "arrival": 1,
+      "departure": 13,
+      "power_kw": 60,
+      "required_slots": 3
+    },
+    {
+      "id": "B007",
+      "arrival": 6,
+      "departure": 20,
+      "power_kw": 60,
+      "required_slots": 4
+    },
+    {
+      "id": "B008",
+      "arrival": 2,
+      "departure": 16,
+      "power_kw": 50,
+      "required_slots": 3
+    },
+    {
+      "id": "B009",
+      "arrival": 9,
+      "departure": 20,
+      "power_kw": 60,
+      "required_slots": 3
+    },
+    {
+      "id": "B010",
+      "arrival": 8,
+      "departure": 20,
+      "power_kw": 40,
+      "required_slots": 6
+    },
+    {
+      "id": "B011",
+      "arrival": 9,
+      "departure": 18,
+      "power_kw": 40,
+      "required_slots": 3
+    },
+    {
+      "id": "B012",
+      "arrival": 3,
+      "departure": 19,
+      "power_kw": 75,
+      "required_slots": 6
+    },
+    {
+      "id": "B013",
+      "arrival": 7,
+      "departure": 16,
+      "power_kw": 50,
+      "required_slots": 7
+    },
+    {
+      "id": "B014",
+      "arrival": 4,
+      "departure": 20,
+      "power_kw": 75,
+      "required_slots": 4
+    },
+    {
+      "id": "B015",
+      "arrival": 9,
+      "departure": 18,
+      "power_kw": 50,
+      "required_slots": 5
+    },
+    {
+      "id": "B016",
+      "arrival": 0,
+      "departure": 11,
+      "power_kw": 75,
+      "required_slots": 7
+    },
+    {
+      "id": "B017",
+      "arrival": 5,
+      "departure": 19,
+      "power_kw": 50,
+      "required_slots": 4
+    },
+    {
+      "id": "B018",
+      "arrival": 2,
+      "departure": 13,
+      "power_kw": 75,
+      "required_slots": 4
+    },
+    {
+      "id": "B019",
+      "arrival": 5,
+      "departure": 14,
+      "power_kw": 50,
+      "required_slots": 6
+    },
+    {
+      "id": "B020",
+      "arrival": 1,
+      "departure": 10,
+      "power_kw": 75,
+      "required_slots": 6
+    },
+    {
+      "id": "B021",
+      "arrival": 1,
+      "departure": 15,
+      "power_kw": 75,
+      "required_slots": 6
+    },
+    {
+      "id": "B022",
+      "arrival": 6,
+      "departure": 22,
+      "power_kw": 50,
+      "required_slots": 3
+    },
+    {
+      "id": "B023",
+      "arrival": 7,
+      "departure": 17,
+      "power_kw": 40,
+      "required_slots": 6
+    },
+    {
+      "id": "B024",
+      "arrival": 2,
+      "departure": 17,
+      "power_kw": 75,
+      "required_slots": 5
+    },
+    {
+      "id": "B025",
+      "arrival": 0,
+      "departure": 15,
+      "power_kw": 75,
+      "required_slots": 5
+    }
+  ],
+  "tariff": [
+    2202,
+    2423,
+    2248,
+    2220,
+    2729,
+    1865,
+    525,
+    616,
+    598,
+    602,
+    275,
+    613,
+    655,
+    551,
+    463,
+    316,
+    333,
+    528,
+    2266,
+    2728,
+    2530,
+    3240,
+    3229,
+    2286
+  ],
+  "power_cap_kw": [
+    279,
+    437,
+    397,
+    412,
+    489,
+    510,
+    404,
+    409,
+    473,
+    481,
+    507,
+    469,
+    421,
+    550,
+    494,
+    484,
+    433,
+    358,
+    350,
+    279,
+    279,
+    279,
+    279,
+    279
+  ],
+  "chargers": 9,
+  "peak_weight": 1,
+  "slot_minutes": 30
+}
