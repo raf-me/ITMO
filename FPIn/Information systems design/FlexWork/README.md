@@ -4,7 +4,7 @@ FlexWork распределяет оплачиваемые поручения м
 
 ## Отчёты
 
-[Методы оптимизации · PDF](docs/Проект%20FlexWork%20Мет-Оп.pdf) · [Проектирование информационных систем · PDF](docs/design/Проект%20FlexWork.pdf)
+[Методы оптимизации · PDF]("https://github.com/raf-me/ITMO/blob/main/FPIn/Information%20systems%20design/FlexWork/docs/design/Проект%20FlexWork%20Мет-Оп.pdf") · [Проектирование информационных систем · PDF](docs/design/Проект%20FlexWork.pdf)
 
 ## Методы оптимизации
 
